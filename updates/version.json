@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "build": "2026.11.17.4",
-  "created": "2026-11-17T01:36:03+08:00",
-  "notes": "界面五项改动（承接上一版，补齐两处）：①设置里可选起始入口（学习通/智慧树），默认不再记住上次的网址；②底部实时预览可拖动拉高（双击复位，也有「↕ 高度」按钮）；③右上角版本号跟随实际 build，开发版显示代码改动时间，有新版本会标出来，点一下进关于页；④昔涟头像默认隐藏，可在设置里打开；⑤答完题后若存在低置信度作答，会额外给一条醒目提醒。",
+  "build": "2026.12.02.1",
+  "created": "2026-12-02T14:29:18+08:00",
+  "notes": "跑完一份作业会多一张复盘卡：哪题没把握就标「错」，点一下保存进错题本；「用量」页新增学习仪表盘，能看到累计答题、今天做了几道、最近一份的用时。另：高级选项里多了「先看答案再落笔」。",
   "app": {
-    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.11.17.4.zip",
-    "size": 1596417,
-    "sha256": "79b5f0b051f4070a2d272811c9b809ce7f60cfb2ca3764a20af0036501a947cc"
+    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.02.1.zip",
+    "size": 1626183,
+    "sha256": "bec68dc828ebac8f6fdea800d1073f23cb1310a410d1b20065ae54e18ad9f6d4"
   },
   "requires_full": false,
   "full_url": "https://wwboi.lanzoue.com/b01i5ye1qb",
