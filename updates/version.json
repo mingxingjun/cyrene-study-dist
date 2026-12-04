@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "build": "2026.12.04.1",
-  "created": "2026-12-04T13:08:23+08:00",
-  "notes": "界面整体改版：顶栏取消，导航改成左侧带文字的分组栏（答题/刷课/解答、用量/设置、用法/关于），正文区更高；底部控制台只占右侧、截图/日志/作答三栏不再等分；输入框和选项卡换成填色样式；图标换成线性图标；设置、用量、刷课、关于在宽屏下自动两栏。两套主题（青瓷月白 / 昔涟粉紫）都保留，切换方式不变。",
+  "build": "2026.12.04.2",
+  "created": "2026-12-04T15:19:10+08:00",
+  "notes": "",
   "app": {
-    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.04.1.zip",
-    "size": 1636860,
-    "sha256": "32eafb341d79ee258942f0ae6e3341f86fb5d31b30d750228f3dcbb333d3e076"
+    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.04.2.zip",
+    "size": 1638148,
+    "sha256": "b5fdfa51650814885883048b1b5b339f71a1159d90a946ee814f07cbc79f4ef1"
   },
   "requires_full": false,
   "full_url": "https://wwboi.lanzoue.com/b01i5ye1qb",
