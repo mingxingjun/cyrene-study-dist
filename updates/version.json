@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "build": "2026.12.02.1",
-  "created": "2026-12-02T14:29:18+08:00",
-  "notes": "跑完一份作业会多一张复盘卡：哪题没把握就标「错」，点一下保存进错题本；「用量」页新增学习仪表盘，能看到累计答题、今天做了几道、最近一份的用时。另：高级选项里多了「先看答案再落笔」。",
+  "build": "2026.12.04.1",
+  "created": "2026-12-04T13:08:23+08:00",
+  "notes": "界面整体改版：顶栏取消，导航改成左侧带文字的分组栏（答题/刷课/解答、用量/设置、用法/关于），正文区更高；底部控制台只占右侧、截图/日志/作答三栏不再等分；输入框和选项卡换成填色样式；图标换成线性图标；设置、用量、刷课、关于在宽屏下自动两栏。两套主题（青瓷月白 / 昔涟粉紫）都保留，切换方式不变。",
   "app": {
-    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.02.1.zip",
-    "size": 1626183,
-    "sha256": "bec68dc828ebac8f6fdea800d1073f23cb1310a410d1b20065ae54e18ad9f6d4"
+    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.04.1.zip",
+    "size": 1636860,
+    "sha256": "32eafb341d79ee258942f0ae6e3341f86fb5d31b30d750228f3dcbb333d3e076"
   },
   "requires_full": false,
   "full_url": "https://wwboi.lanzoue.com/b01i5ye1qb",
