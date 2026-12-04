@@ -2,7 +2,7 @@
   "schema": 1,
   "build": "2026.12.04.2",
   "created": "2026-12-04T15:19:10+08:00",
-  "notes": "",
+  "notes": "主题换成「雾蓝靛青」，分浅色和深色两档，昔涟粉紫原样保留。设置 → 界面主题现在有三张卡；原来的「青瓷月白」退役，老用户升级后自动转到雾蓝浅色。只换配色，布局和功能没动。",
   "app": {
     "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.04.2.zip",
     "size": 1638148,
