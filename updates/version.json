@@ -2,7 +2,7 @@
   "schema": 1,
   "build": "2026.12.04.4",
   "created": "2026-12-04T19:02:19+08:00",
-  "notes": "",
+  "notes": "修掉状态栏把模型来源写死成 LM Studio 的问题：现在按实际模型来源显示（DeepSeek / Kimi / 自定义接口 / LM Studio），刷课弹题同步生效。",
   "app": {
     "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.04.4.zip",
     "size": 1640816,
