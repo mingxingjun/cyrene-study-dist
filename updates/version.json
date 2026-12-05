@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "build": "2026.12.04.4",
-  "created": "2026-12-04T19:02:19+08:00",
-  "notes": "修掉状态栏把模型来源写死成 LM Studio 的问题：现在按实际模型来源显示（DeepSeek / Kimi / 自定义接口 / LM Studio），刷课弹题同步生效。",
+  "build": "2026.12.05.1",
+  "created": "2026-12-05T13:39:33+08:00",
+  "notes": "状态栏显示到具体型号（如 DeepSeek · deepseek-flash）；超长型号自动截断，鼠标悬停看全文；不再把模型来源写死成 LM Studio",
   "app": {
-    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.04.4.zip",
-    "size": 1640816,
-    "sha256": "0d8710c75e907b5dcc95fe26469e64efe3690c2820e92df1fbd0d2c533e10c6c"
+    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.05.1.zip",
+    "size": 1642562,
+    "sha256": "e1584739b42115c3fbb955d69367a7ac227218cfb1d132cc6cc2f086d1b2943e"
   },
   "requires_full": false,
   "full_url": "https://wwboi.lanzoue.com/b01i5ye1qb",
