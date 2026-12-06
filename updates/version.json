@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "build": "2026.12.05.1",
-  "created": "2026-12-05T13:39:33+08:00",
-  "notes": "状态栏显示到具体型号（如 DeepSeek · deepseek-flash）；超长型号自动截断，鼠标悬停看全文；不再把模型来源写死成 LM Studio",
+  "build": "2026.12.06.1",
+  "created": "2026-12-06T17:24:22+08:00",
+  "notes": "双空填空不再答案对调：按页面「第N空」标签定序（iframe 坐标不可靠时也稳）；2 空组也打印排序依据；第7题「1/2」会落进半径空",
   "app": {
-    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.05.1.zip",
-    "size": 1642562,
-    "sha256": "e1584739b42115c3fbb955d69367a7ac227218cfb1d132cc6cc2f086d1b2943e"
+    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.06.1.zip",
+    "size": 1645173,
+    "sha256": "d0562780859f1610a572cc0d116160dba6e73e6653f8a59212998dcb4e2e3fb2"
   },
   "requires_full": false,
   "full_url": "https://wwboi.lanzoue.com/b01i5ye1qb",
