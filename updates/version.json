@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "build": "2026.12.10.1",
-  "created": "2026-12-10T13:05:41+08:00",
+  "build": "2026.12.10.2",
+  "created": "2026-12-10T13:09:58+08:00",
   "notes": "修：一页两个视频只播第一个 —— 播完先滚到底、等新卡片补进 DOM 再收工（最多等 3 轮）；单个任务点打不开也不再牵连整章。修：空白分节不再当成「页面结构变了」直接停，会认成空节拍并自动跳到下一节。",
   "app": {
-    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.10.1.zip",
-    "size": 1649264,
-    "sha256": "c6b67f0e9e368cda628d0a4ef783bdb601d4a0369e4923f383385c33409ec3cb"
+    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.10.2.zip",
+    "size": 1649292,
+    "sha256": "69c0923d5eca0221791f960e5e3b39c590202621e4fcc27f289464dc9d47143d"
   },
   "requires_full": false,
   "full_url": "https://wwboi.lanzoue.com/b01i5ye1qb",
