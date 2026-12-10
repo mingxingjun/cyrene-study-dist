@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "build": "2026.12.10.3",
-  "created": "2026-12-10T13:19:32+08:00",
-  "notes": "一页两个视频：第一个做完后整栏被误判成已完成，第二个不播（视频任务点改为全部完成才算完成）",
+  "build": "2026.12.10.4",
+  "created": "2026-12-10T13:31:15+08:00",
+  "notes": "",
   "app": {
-    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.10.3.zip",
-    "size": 1649665,
-    "sha256": "afa8123cba1db53c0e99b8b1f39bc02966b63499f5cf1238ddd0f00f953896a1"
+    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.10.4.zip",
+    "size": 1651729,
+    "sha256": "d00c1e92562324de8ba5f3f278a0315eeb88a34ab5f0216042441f8923bf3f9f"
   },
   "requires_full": false,
   "full_url": "https://wwboi.lanzoue.com/b01i5ye1qb",
