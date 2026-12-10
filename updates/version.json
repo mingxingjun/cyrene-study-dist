@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "build": "2026.12.06.1",
-  "created": "2026-12-06T17:24:22+08:00",
-  "notes": "双空填空不再答案对调：按页面「第N空」标签定序（iframe 坐标不可靠时也稳）；2 空组也打印排序依据；第7题「1/2」会落进半径空",
+  "build": "2026.12.10.1",
+  "created": "2026-12-10T13:05:41+08:00",
+  "notes": "修：一页两个视频只播第一个 —— 播完先滚到底、等新卡片补进 DOM 再收工（最多等 3 轮）；单个任务点打不开也不再牵连整章。修：空白分节不再当成「页面结构变了」直接停，会认成空节拍并自动跳到下一节。",
   "app": {
-    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.06.1.zip",
-    "size": 1645173,
-    "sha256": "d0562780859f1610a572cc0d116160dba6e73e6653f8a59212998dcb4e2e3fb2"
+    "url": "https://cdn.jsdelivr.net/gh/mingxingjun/cyrene-study-dist@main/updates/app-2026.12.10.1.zip",
+    "size": 1649264,
+    "sha256": "c6b67f0e9e368cda628d0a4ef783bdb601d4a0369e4923f383385c33409ec3cb"
   },
   "requires_full": false,
   "full_url": "https://wwboi.lanzoue.com/b01i5ye1qb",
